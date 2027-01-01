@@ -229,10 +229,10 @@ A curated list of **Web3 privacy protocols**: networks, rollups, libraries, wall
 
 ### Soda Labs
 
-**Summary:** Pioneering Garbled Circuit-based MPC for decentralized private computation. Inventors of the gcEVM (GC-for-EVM) stack to enable encrypted smart contract logic.
+**Summary:** Bubble, a privacy layer for public EVM chains that uses multi-party computation (MPC) with garbled circuits, including the gcEVM (GC-for-EVM) stack for encrypted smart contract logic and ERC-7984 confidential tokens.
 
 - **Website:** [https://sodalabs.xyz](https://sodalabs.xyz)
-- **Docs:** [https://soda-labs.gitbook.io/soda-labs/](https://soda-labs.gitbook.io/soda-labs/)
+- **Docs:** [https://docs.sodalabs.xyz](https://docs.sodalabs.xyz)
 - **Repo(s):** [https://github.com/soda-mpc](https://github.com/soda-mpc)
 - **Category:** Garbled Circuit Cryptography, MPC, Research, gcEVM/Coprocessor
 - **Core Technology:** MPC, GC
